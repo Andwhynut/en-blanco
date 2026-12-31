@@ -1,0 +1,10 @@
+{
+  "name": "en-blanco",
+  "version": "1.0.0",
+  "description": "Turns photos, videos and the story of your animal into a two and a half minute ink film with its own soundtrack.",
+  "author": { "name": "Andwhynut", "url": "https://github.com/Andwhynut" },
+  "homepage": "https://github.com/Andwhynut/en-blanco",
+  "repository": "https://github.com/Andwhynut/en-blanco",
+  "license": "MIT",
+  "keywords": ["pets", "tribute", "memorial", "animation", "ink", "video"]
+}

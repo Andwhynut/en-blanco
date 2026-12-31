@@ -1,0 +1,68 @@
+{
+  "name": "Kiwi",
+  "title": "EN VERDE",
+  "shout": "¡HOLA!",
+  "colors": {
+    "paper": "#6fae3c"
+  },
+  "animal": {
+    "species": "loro",
+    "marks": [
+      {
+        "on": "head",
+        "color": "#e7c23a"
+      },
+      {
+        "on": "wings",
+        "color": "#3f8f4e"
+      },
+      {
+        "on": "tail",
+        "color": "#2f6fb0"
+      }
+    ]
+  },
+  "people": [
+    {
+      "hair": "largo"
+    },
+    {
+      "kind": "kid"
+    }
+  ],
+  "friends": [
+    {
+      "species": "gato",
+      "color": "#3a3436"
+    }
+  ],
+  "story": {
+    "now": "gone",
+    "place": "pueblo",
+    "moments": [
+      "primavera",
+      "hogar",
+      "noche"
+    ],
+    "beats": [
+      {
+        "type": "llegada",
+        "from": "jaula"
+      },
+      {
+        "type": "baile"
+      },
+      {
+        "type": "viaje",
+        "vehicle": "bici"
+      },
+      {
+        "type": "travesura",
+        "thing": "galleta"
+      }
+    ]
+  },
+  "captions": {
+    "02": "Te subiste a mi dedo"
+  }
+}

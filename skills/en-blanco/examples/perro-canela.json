@@ -1,0 +1,53 @@
+{
+  "name": "Canela",
+  "title": "EN CANELA",
+  "colors": {
+    "paper": "#c9935a"
+  },
+  "animal": {
+    "species": "labrador",
+    "nose_color": "#2a2024",
+    "collar_color": "#2f62d9",
+    "marks": [
+      {
+        "on": "chest",
+        "color": "#efe0c4"
+      },
+      {
+        "on": "muzzle",
+        "color": "#6b4526"
+      }
+    ]
+  },
+  "people": [
+    {
+      "hair": "rizado"
+    }
+  ],
+  "story": {
+    "now": "gone",
+    "place": "montaña",
+    "moments": [
+      "playa",
+      "otoño",
+      "nieve"
+    ],
+    "beats": [
+      {
+        "type": "llegada",
+        "from": "caja"
+      },
+      {
+        "type": "juego",
+        "thing": "palo"
+      },
+      {
+        "type": "viaje",
+        "vehicle": "coche"
+      },
+      {
+        "type": "agua"
+      }
+    ]
+  }
+}

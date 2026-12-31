@@ -1,0 +1,8 @@
+{
+  "name": "en-blanco",
+  "description": "Ink films made from the photos and the story of your animal.",
+  "owner": { "name": "Andwhynut", "url": "https://github.com/Andwhynut" },
+  "plugins": [
+    { "name": "en-blanco", "source": "./", "description": "Photos, videos and the story of your animal become an ink film. / Fotos, vídeos y la historia de tu animal se convierten en una película de tinta." }
+  ]
+}

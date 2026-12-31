@@ -1,0 +1,54 @@
+{
+  "name": "Sombra",
+  "title": "EN NEGRO",
+  "shout": "¡MIAU!",
+  "colors": {
+    "paper": "#1d1a20"
+  },
+  "animal": {
+    "species": "gato",
+    "eye_color": "#d8c33a",
+    "marks": [
+      {
+        "on": "chest",
+        "color": "#efe9e0"
+      }
+    ]
+  },
+  "people": [
+    {
+      "hair": "moño"
+    }
+  ],
+  "friends": [
+    {
+      "species": "labrador",
+      "color": "#c9935a"
+    }
+  ],
+  "story": {
+    "now": "old",
+    "place": "casa",
+    "moments": [
+      "hogar",
+      "nieve",
+      "primavera"
+    ],
+    "beats": [
+      {
+        "type": "llegada",
+        "from": "lluvia"
+      },
+      {
+        "type": "juego",
+        "thing": "hilo"
+      },
+      {
+        "type": "espera"
+      },
+      {
+        "type": "amigo"
+      }
+    ]
+  }
+}
